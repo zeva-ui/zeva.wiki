@@ -30,6 +30,7 @@ restrictions:
 
 Our bug tracker utilizes several labels to help organize and identify issues. Here's what they represent and how we use them:
 
+- `repo-management` - Issues related to repository management;
 - `discussion` - Something should be discussed by the core team, before anything happens;
 - `bug` - Something isn't working;
 - `duplicate` - This issue or pull request already exists;
